@@ -5,28 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>Lễ Thành Hôn | Văn Lợi &amp; Quỳnh Trang</title>
+  <title>Trân trọng kính mời tới dự Lễ Thành Hôn</title>
   <!-- Thẻ hiển thị thẻ xem trước đồng nhất trên Zalo, Facebook, Messenger, Telegram & các mạng xã hội -->
   <link rel="canonical" href="https://nvloi9598.github.io/Thiepcuoi1/nhatrai.html" />
-  <meta name="description" content="Trân trọng kính mời Quý khách tới dự buổi tiệc chung vui cùng gia đình chúng tôi • 16 - 17.12.2026" />
+  <meta name="description" content="Văn Lợi & Quỳnh Trang • 16 - 17.12.2026" />
   <meta property="og:site_name" content="Thiệp Cưới Văn Lợi & Quỳnh Trang" />
   <meta property="og:locale" content="vi_VN" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nvloi9598.github.io/Thiepcuoi1/nhatrai.html" />
-  <meta property="og:title" content="Lễ Thành Hôn | Văn Lợi & Quỳnh Trang" />
-  <meta property="og:description" content="Trân trọng kính mời Quý khách tới dự buổi tiệc chung vui cùng gia đình chúng tôi • 16 - 17.12.2026" />
+  <meta property="og:title" content="Trân trọng kính mời tới dự Lễ Thành Hôn" />
+  <meta property="og:description" content="Văn Lợi & Quỳnh Trang • 16 - 17.12.2026" />
   <meta property="og:image" content="https://nvloi9598.github.io/Thiepcuoi1/anh1.jpg" />
   <meta property="og:image:secure_url" content="https://nvloi9598.github.io/Thiepcuoi1/anh1.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="1600" />
-  <meta property="og:image:alt" content="Thiệp Cưới Lễ Thành Hôn - Văn Lợi & Quỳnh Trang" />
+  <meta property="og:image:alt" content="Trân trọng kính mời tới dự Lễ Thành Hôn - Văn Lợi & Quỳnh Trang" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Lễ Thành Hôn | Văn Lợi & Quỳnh Trang" />
-  <meta name="twitter:description" content="Trân trọng kính mời Quý khách tới dự buổi tiệc chung vui cùng gia đình chúng tôi • 16 - 17.12.2026" />
+  <meta name="twitter:title" content="Trân trọng kính mời tới dự Lễ Thành Hôn" />
+  <meta name="twitter:description" content="Văn Lợi & Quỳnh Trang • 16 - 17.12.2026" />
   <meta name="twitter:image" content="https://nvloi9598.github.io/Thiepcuoi1/anh1.jpg" />
-  <meta itemprop="name" content="Lễ Thành Hôn | Văn Lợi & Quỳnh Trang" />
-  <meta itemprop="description" content="Trân trọng kính mời Quý khách tới dự buổi tiệc chung vui cùng gia đình chúng tôi • 16 - 17.12.2026" />
+  <meta itemprop="name" content="Trân trọng kính mời tới dự Lễ Thành Hôn" />
+  <meta itemprop="description" content="Văn Lợi & Quỳnh Trang • 16 - 17.12.2026" />
   <meta itemprop="image" content="https://nvloi9598.github.io/Thiepcuoi1/anh1.jpg" />
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -605,8 +605,8 @@
              alt="Ảnh đại diện thiệp"
              class="w-10 h-10 rounded-lg object-cover border border-amber-300/60 shrink-0" />
         <div class="min-w-0 flex-1 text-left">
-          <p class="text-[11px] font-bold text-amber-200 truncate">Lễ Thành Hôn | Văn Lợi &amp; Quỳnh Trang</p>
-          <p id="quick-guest-card-subtitle" class="text-[10px] text-amber-100/80 truncate">Kính mời: Quý Khách</p>
+          <p id="quick-guest-card-title" class="text-[11px] font-bold text-amber-200 truncate">Trân trọng kính mời tới dự Lễ Thành Hôn</p>
+          <p id="quick-guest-card-subtitle" class="text-[10px] text-amber-100/80 truncate">Quý Khách</p>
         </div>
       </div>
     </div>
@@ -653,15 +653,24 @@
       currentGuestName = cleanName;
       const curtainEl = document.getElementById("curtain-guest-name");
       const page2El = document.getElementById("page2-guest-name");
+      const cardTitleEl = document.getElementById("quick-guest-card-title");
+      const cardSubEl = document.getElementById("quick-guest-card-subtitle");
+
       if (curtainEl) curtainEl.textContent = cleanName;
       if (page2El) page2El.textContent = cleanName;
 
-      // Đồng bộ tiêu đề trang theo tên khách mời
-      if (cleanName !== DEFAULT_GUEST_NAME) {
-        document.title = `Lễ Thành Hôn | Kính Mời ${cleanName}`;
-      } else {
-        document.title = "Lễ Thành Hôn | Văn Lợi & Quỳnh Trang";
-      }
+      const dynamicTitle = cleanName !== DEFAULT_GUEST_NAME
+        ? `Trân trọng kính mời tới dự Lễ Thành Hôn - ${cleanName}`
+        : "Trân trọng kính mời tới dự Lễ Thành Hôn";
+
+      document.title = dynamicTitle;
+      const ogTitleMeta = document.querySelector('meta[property="og:title"]');
+      const twTitleMeta = document.querySelector('meta[name="twitter:title"]');
+      if (ogTitleMeta) ogTitleMeta.setAttribute("content", dynamicTitle);
+      if (twTitleMeta) twTitleMeta.setAttribute("content", dynamicTitle);
+
+      if (cardTitleEl) cardTitleEl.textContent = dynamicTitle;
+      if (cardSubEl) cardSubEl.textContent = cleanName;
     }
 
     function buildGuestShareUrl(guestName) {
@@ -744,14 +753,8 @@
 
     function handleQuickGuestInput() {
       const input = document.getElementById("quick-guest-input");
-      const subtitleEl = document.getElementById("quick-guest-card-subtitle");
       if (!input) return;
-      const val = input.value;
-      applyGuestName(val);
-      if (subtitleEl) {
-        const clean = val.trim();
-        subtitleEl.textContent = clean ? `Kính mời: ${clean}` : "Kính mời: Quý Khách";
-      }
+      applyGuestName(input.value);
     }
 
     async function writeTextToClipboard(text) {
@@ -809,7 +812,9 @@
       const input = document.getElementById("quick-guest-input");
       const nameVal = input ? input.value.trim() : "";
       const finalUrl = buildGuestShareUrl(nameVal);
-      const inviteTitle = "Lễ Thành Hôn | Văn Lợi & Quỳnh Trang";
+      const inviteTitle = nameVal
+        ? `Trân trọng kính mời tới dự Lễ Thành Hôn - ${nameVal}`
+        : "Trân trọng kính mời tới dự Lễ Thành Hôn";
 
       await writeTextToClipboard(finalUrl);
 
